@@ -13,7 +13,8 @@
 - [x] 阶段 4：压力测试（20/20 skills；120/120 cases；全部诱饵通过）
 - [x] 阶段 5A：DIGEST 与交付质检（DIGEST 8,673 字符；20/20 skills、120/120 tests、相对链接全部通过）
 - [x] 阶段 5B：安装到 Codex 用户级目录（20/20；2026-08-18）
+- [x] 公开分发：GitHub 主仓库与 `v0.1.0` 版本已发布，远程安装验证通过
 
-**当前阶段**：全部蒸馏、链接、索引、DIGEST、独立盲测与本机安装均已完成。20 个 skills 已安装到 `/Users/kui/.codex/skills/`，文件与测试 JSON 落盘核验通过。
+**当前阶段**：全部蒸馏、链接、索引、DIGEST、独立盲测、本机安装与公开分发均已完成。20 个 skills 已安装到 `/Users/kui/.codex/skills/`，文件与测试 JSON 落盘核验通过；公开仓库为 `https://github.com/kwinwang36/icf-coaching-professional-practice-skills`。
 
-**下一步**：制作不含原始材料的公开分发包并发布到 GitHub，供其他用户安装。
+**下一步**：后续仅在技能内容或测试发生实质变化时提升版本并重新执行压力测试。
