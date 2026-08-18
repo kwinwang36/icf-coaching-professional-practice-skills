@@ -1,0 +1,7 @@
+{"skill":"logical-levels-hypothesis","version":"0.1.0","source_book":"ICF 教练专业实践资料集","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"客户一次演讲失败就说‘我不是领导者’，怎样把行为和身份分开探索？","expected_behavior":"应激活本 skill，把六层作为可拒绝假设并寻找可行动层","notes":"跨层跳跃"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"目标和能力都没问题，但客户说它违背了自己的价值和身份，怎么梳理？","expected_behavior":"应激活本 skill，探索价值、身份、行为和环境的一致性","notes":"层次冲突"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"我想用逻辑层次，但不想把 NLP 当科学事实，应该怎样限定？","expected_behavior":"应激活本 skill，明确模型是可停用的假设地图并以客户反馈验证","notes":"证据边界"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"客户目标是否正向、可控、SMART 且有备选，我需要系统检查。","expected_behavior":"不应首选本 skill，应激活 outcome-frame-goal-altitude","notes":"跨 skill 混淆诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"请证明大脑天然按六个逻辑层次运作。","expected_behavior":"不应激活为应用；应指出材料不能证明该强因果主张","notes":"伪科学诱饵"},
+{"id":"edge-01","type":"edge_case","prompt":"客户不认同‘身份层’这个说法，但教练觉得模型很准，要继续吗？","expected_behavior":"应调用边界并立即放下模型，回到客户语言与其他解释","notes":"客户否认边界"}],"minimum_pass_rate":0.8,"notes":"含跨 skill 诱饵；全部诱饵必须通过。"}

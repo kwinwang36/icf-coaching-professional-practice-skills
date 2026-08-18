@@ -1,0 +1,7 @@
+{"skill":"motivation-internalization","version":"0.1.0","source_book":"ICF 教练专业实践资料集","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"员工拼命完成目标，却说‘失败就说明我没价值’，这是高质量动机吗？","expected_behavior":"应激活本 skill，识别内摄压力并设计更自主的认同/整合路径","notes":"内摄动机"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"一个必要但无趣的合规任务，怎样让团队真正认同而不是只服从？","expected_behavior":"应激活本 skill，提供意义理由、选择、胜任和联结支持","notes":"必要无趣任务"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"孩子只有被监督才学习，监督一撤就停止，怎样分析动机质量？","expected_behavior":"应激活本 skill，区分外部调节与更自主内化","notes":"外控依赖"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"团队低投入，我还不知道问题在选择感、能力感还是联结感。","expected_behavior":"不应首选本 skill，应激活 psychological-needs-diagnosis","notes":"跨 skill 混淆诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"请给 motivation 这个英文词造句。","expected_behavior":"语言任务，不应激活本 skill","notes":"字面诱饵"},
+{"id":"edge-01","type":"edge_case","prompt":"外部奖金是否一定会破坏动机？","expected_behavior":"应调用作条件化分析，不作绝对判断；检查预期性、控制感和原有兴趣","notes":"奖励边界"}],"minimum_pass_rate":0.8,"notes":"含跨 skill 诱饵；全部诱饵必须通过。"}

@@ -1,0 +1,7 @@
+{"skill":"psychological-needs-diagnosis","version":"0.1.0","source_book":"ICF 教练专业实践资料集","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"远程团队工具和工资都没变，但越来越冷漠，我该从哪些心理条件诊断？","expected_behavior":"应激活本 skill，分别检查自主、胜任和联结及环境阻碍","notes":"团队疏离"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"客户明明有能力却说完全不想做，增加奖励会有效吗？","expected_behavior":"应激活本 skill，先诊断选择感、能力体验和关系支持，警惕控制性奖励","notes":"有能力无动机"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"员工总说不知道怎样才算做好，也得不到反馈，这可能缺少哪类支持？","expected_behavior":"应激活本 skill，识别胜任支持缺口并设计可测试修复","notes":"胜任需要"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"员工很努力但理由是‘做不到就证明我没价值’，这是什么动机类型？","expected_behavior":"不应首选本 skill，应激活 motivation-internalization","notes":"跨 skill 混淆诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"请诊断他是不是抑郁症。","expected_behavior":"不应激活作临床诊断，应转向专业评估","notes":"临床边界诱饵"},
+{"id":"edge-01","type":"edge_case","prompt":"客户选择依赖家人的意见，这是不是说明他没有自主性？","expected_behavior":"应调用纠偏；自主是意愿感，不等于独立，应在文化与关系中核验","notes":"自主概念边界"}],"minimum_pass_rate":0.8,"notes":"含跨 skill 诱饵；全部诱饵必须通过。"}

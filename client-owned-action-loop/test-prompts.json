@@ -1,0 +1,7 @@
+{"skill":"client-owned-action-loop","version":"0.1.0","source_book":"ICF 教练专业实践资料集","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"客户有了重要洞察，但不知道下一步，也不想承诺完整计划，怎么办？","expected_behavior":"应激活本 skill，设计客户选择的最小研究或试验步骤","notes":"最小行动"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"行动计划听起来很好，但客户信心只有三分，怎样调整？","expected_behavior":"应激活本 skill，缩小或改造计划并补充资源、障碍与支持","notes":"低信心"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"怎样做问责才不会变成教练监督或布置作业？","expected_behavior":"应激活本 skill，由客户选择问责方式、频率和复盘标准","notes":"自主问责"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"客户目标依赖上司改变，而且没有清楚成功证据，先怎么重写目标？","expected_behavior":"不应首选本 skill，应激活 outcome-frame-goal-altitude","notes":"跨 skill 混淆诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"给我列一个你认为最好的晨间习惯计划。","expected_behavior":"不应直接替用户设计客户行动，应先澄清所有权和情境","notes":"替代选择诱饵"},
+{"id":"edge-01","type":"edge_case","prompt":"客户没有任何行动，只想继续消化洞察，这次会谈算失败吗？","expected_behavior":"不应判定失败；可调用检查准备度并允许无行动收尾或选择观察步骤","notes":"无行动边界"}],"minimum_pass_rate":0.8,"notes":"含跨 skill 诱饵；全部诱饵必须通过。"}

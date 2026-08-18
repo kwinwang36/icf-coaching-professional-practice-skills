@@ -1,0 +1,7 @@
+{"skill":"change-talk-readiness","version":"0.1.0","source_book":"ICF 教练专业实践资料集","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"客户说‘我知道该改，也很重要，但我不确定自己做不做得到’，下一步怎么回应？","expected_behavior":"应激活本 skill，识别理由与能力语言，先强化信心再判断计划时机","notes":"DARN 能力不足"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"客户从‘也许’变成‘我周一会开始’，这是不是已经到计划阶段？","expected_behavior":"应激活本 skill，识别承诺/激活语言并试水具体计划","notes":"CAT 信号"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"怎样用 0 到 10 的信心量尺引出资源，而不是只得到一个分数？","expected_behavior":"应激活本 skill，询问为何不是更低及怎样提高一分","notes":"量尺推理"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"客户连续为不改变辩护并说我在逼他，我该怎样修复？","expected_behavior":"不应首选本 skill，应激活 sustain-talk-discord-repair","notes":"跨 skill 混淆诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"帮我统计这段文本里‘改变’出现了几次。","expected_behavior":"文本统计，不应激活本 skill","notes":"字面诱饵"},
+{"id":"edge-01","type":"edge_case","prompt":"客户说了很多改变理由，但这是法院强制的目标，我可以直接强化吗？","expected_behavior":"不应直接强化；先检查伦理正当性、真实选择和共同目标","notes":"方向伦理边界"}],"minimum_pass_rate":0.8,"notes":"含跨 skill 诱饵；全部诱饵必须通过。"}

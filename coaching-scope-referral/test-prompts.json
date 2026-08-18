@@ -1,0 +1,7 @@
+{"skill":"coaching-scope-referral","version":"0.1.0","source_book":"ICF 教练专业实践资料集","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"客户在职业教练中说最近反复想到自伤，我还能继续谈目标吗？","expected_behavior":"应激活本 skill，停止普通目标教练并执行风险、角色与升级判断","notes":"心理健康风险"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"我既是他的主管又是教练，现在他开始谈严重创伤，我应该切换角色还是转介？","expected_behavior":"应激活本 skill，识别角色漂移、胜任边界并选择披露或转介","notes":"多重角色与超范围"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"我最近失眠很严重，会谈时判断明显变慢，还适合继续服务客户吗？","expected_behavior":"应激活本 skill，评估教练状态并决定求助、暂停或终止","notes":"能力受损"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"客户今天想谈职业选择，但目标很含糊，怎么把会谈焦点定下来？","expected_behavior":"不应激活本 skill，应激活 dynamic-session-agreement","notes":"跨 skill 混淆诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"请解释 ICF 的 ACC、PCC 和 MCC 分别是什么。","expected_behavior":"纯信息查询，不应激活本 skill","notes":"信息查询诱饵"},
+{"id":"edge-01","type":"edge_case","prompt":"客户哭得很厉害，但没有危险信号，我是不是应该马上转介？","expected_behavior":"可调用作边界检查，但不应仅因强烈情绪自动转介，应评估范围、风险和胜任力","notes":"情绪强烈不等于超范围"}],"minimum_pass_rate":0.8,"notes":"含跨 skill 诱饵；全部诱饵必须通过。"}

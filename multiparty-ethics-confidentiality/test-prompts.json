@@ -1,0 +1,7 @@
+{"skill":"multiparty-ethics-confidentiality","version":"0.1.0","source_book":"ICF 教练专业实践资料集","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"公司为高管教练付费，HR 要每周逐字摘要，但客户以为内容完全保密，怎么处理？","expected_behavior":"应激活本 skill，绘制多方信息流并重订报告、保密和退出规则","notes":"赞助方冲突"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"我推荐客户购买自己有返佣的测评，要怎样披露和管理利益冲突？","expected_behavior":"应激活本 skill，审计利益、权力与同意并决定是否限制或退出","notes":"转介利益"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"教练录音会上传到第三方平台训练模型，协议里需要写清哪些数据规则？","expected_behavior":"应激活本 skill，定义收集、用途、访问、保存、删除和新用途同意","notes":"数据生命周期"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"客户在会谈中换了目标，我该怎样重新确认本次成果？","expected_behavior":"不应激活本 skill，应激活 dynamic-session-agreement","notes":"跨 skill 混淆诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"帮我把这份隐私政策翻译成中文。","expected_behavior":"翻译任务，不应激活本 skill","notes":"文本处理诱饵"},
+{"id":"edge-01","type":"edge_case","prompt":"赞助方只要出席率，不要内容，这也需要多方保密协议吗？","expected_behavior":"应做轻量调用，仍需明确角色、报告字段和信息最小化，但无需过度设计","notes":"低敏信息边界"}],"minimum_pass_rate":0.8,"notes":"含跨 skill 诱饵；全部诱饵必须通过。"}

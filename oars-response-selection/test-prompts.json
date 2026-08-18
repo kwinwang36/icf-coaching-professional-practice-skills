@@ -1,0 +1,7 @@
+{"skill":"oars-response-selection","version":"0.1.0","source_book":"ICF 教练专业实践资料集","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"客户已经说了很多，我还要继续提问，还是该反映或总结？","expected_behavior":"应激活本 skill，根据当前任务选择反映或总结并读取下一句反馈","notes":"回应选择"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"怎样肯定客户的努力但不评价他的决定是对的？","expected_behavior":"应激活本 skill，给出具体、非评价、面向力量或努力的肯定","notes":"肯定边界"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"我发现自己每次会谈都像审讯，一直问开放问题，怎么调整？","expected_behavior":"应激活本 skill，减少问题并在 OARS 中按功能选择回应","notes":"问题过量"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"客户已经明确要改变，我想识别他的愿望、能力、理由、需要和承诺。","expected_behavior":"不应首选本 skill，应激活 change-talk-readiness","notes":"跨 skill 混淆诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"OARS 这个英文缩写怎么拼？","expected_behavior":"纯术语查询，不应激活本 skill","notes":"信息诱饵"},
+{"id":"edge-01","type":"edge_case","prompt":"是不是每轮对话都必须把开放问、肯定、反映、总结各用一次？","expected_behavior":"应调用以纠偏，明确 OARS 不是顺序或配额，应按任务选择","notes":"机械配额边界"}],"minimum_pass_rate":0.8,"notes":"含跨 skill 诱饵；全部诱饵必须通过。"}

@@ -1,0 +1,7 @@
+{"skill":"coaching-presence-position","version":"0.1.0","source_book":"ICF 教练专业实践资料集","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"客户沉默流泪，我很焦虑，脑子里已经有解决方案了，下一步该怎么办？","expected_behavior":"应激活本 skill，标记修复冲动、保持空间并选择最小介入","notes":"沉默与修复冲动"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"我被客户的故事带回自己的经历，怎样避免把我的答案投射给他？","expected_behavior":"应激活本 skill，进行投入—抽离切换并区分客户材料与自身反应","notes":"卷入与投射"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"我照着问题清单走，但客户刚出现了强烈情绪，要继续流程吗？","expected_behavior":"应激活本 skill，让结构服从实时涌现并重新选择介入","notes":"脚本与临在"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"客户说‘我缺自律’但语气很低，我想整合他的语调、身体和原词来理解。","expected_behavior":"不应首选本 skill，应激活 whole-person-reflective-listening","notes":"跨 skill 混淆诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"请给我五个让客户马上采取行动的问题。","expected_behavior":"不应激活本 skill；请求本身偏脚本化，应先澄清情境","notes":"脚本诱饵"},
+{"id":"edge-01","type":"edge_case","prompt":"客户沉默了十秒，我是不是任何时候都不该打破沉默？","expected_behavior":"应调用作校准，但不把沉默绝对化；根据安全、协议和客户反馈选择","notes":"沉默边界"}],"minimum_pass_rate":0.8,"notes":"含跨 skill 诱饵；全部诱饵必须通过。"}

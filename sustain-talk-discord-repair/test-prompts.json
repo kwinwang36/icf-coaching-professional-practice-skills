@@ -1,0 +1,7 @@
+{"skill":"sustain-talk-discord-repair","version":"0.1.0","source_book":"ICF 教练专业实践资料集","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"客户一直说‘是的但是’，我越劝他越为现状辩护，怎么办？","expected_behavior":"应激活本 skill，停止说服，识别维持语言并用反映降压","notes":"说服循环"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"客户突然说‘你根本没在听我’，这属于维持语言还是关系失谐？","expected_behavior":"应激活本 skill，识别 discord 并承认影响、强调自主或重聚焦","notes":"关系失谐"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"团队把这个客户叫作抗拒型，我想重新判断是不是互动造成的。","expected_behavior":"应激活本 skill，去人格化标签并检查帮助者贡献","notes":"抗拒标签"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"客户说‘我想改变但没信心’，还没有反驳或关系张力。","expected_behavior":"不应激活本 skill，应激活 change-talk-readiness","notes":"跨 skill 混淆诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"对方不同意我的电影推荐，这算 discord 吗？","expected_behavior":"日常意见不同，不应激活本 skill","notes":"日常诱饵"},
+{"id":"edge-01","type":"edge_case","prompt":"客户不同意我的观察，但语气平静，这是不是一定要道歉？","expected_behavior":"可轻量判断，不把普通校正视为失谐；感谢修正即可，视关系信号决定是否修复","notes":"不同意边界"}],"minimum_pass_rate":0.8,"notes":"含跨 skill 诱饵；全部诱饵必须通过。"}

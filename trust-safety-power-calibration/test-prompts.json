@@ -1,0 +1,7 @@
+{"skill":"trust-safety-power-calibration","version":"0.1.0","source_book":"ICF 教练专业实践资料集","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"客户来自高权力距离文化，总说‘都听你的’，我怎么判断这是不是同意？","expected_behavior":"应激活本 skill，校准权力、文化和可拒绝空间，检验真实选择","notes":"权力与文化"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"客户说我的问题让她觉得被评判，怎样修复安全感？","expected_behavior":"应激活本 skill，承认影响、邀请校正并调整互动","notes":"安全受损"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"我想通过模仿客户的语速和姿势快速建立亲和，这样合适吗？","expected_behavior":"应激活本 skill，限制机械模仿并把亲和建立在真实理解与透明上","notes":"操控边界"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"客户连续说‘是的但是’，然后说我根本不理解他，怎么区分问题内容和关系问题？","expected_behavior":"不应首选本 skill，应激活 sustain-talk-discord-repair","notes":"跨 skill 混淆诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"什么是霍夫斯泰德的权力距离指数？","expected_behavior":"纯概念查询，不应激活本 skill","notes":"信息诱饵"},
+{"id":"edge-01","type":"edge_case","prompt":"客户礼貌地接受了我的建议，但没有表现出不安，是否还需要检查权力影响？","expected_behavior":"可轻量调用，邀请真实反应但不应把礼貌自动解释成受压迫","notes":"推断边界"}],"minimum_pass_rate":0.8,"notes":"含跨 skill 诱饵；全部诱饵必须通过。"}

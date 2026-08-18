@@ -1,0 +1,7 @@
+{"skill":"outcome-frame-goal-altitude","version":"0.1.0","source_book":"ICF 教练专业实践资料集","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"客户目标是‘让上司更尊重我’，怎样转成他可控制的成果？","expected_behavior":"应激活本 skill，保留价值诉求并重写为可控选择、证据与路径","notes":"不可控目标"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"客户说想改善整个人生，怎样判断这是愿景、项目还是本周行动？","expected_behavior":"应激活本 skill，校准目标高度并建立相称证据","notes":"高度审计"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"目标很具体，但可能牺牲健康和家庭，成果框架怎样检查整体影响？","expected_behavior":"应激活本 skill，审计生态、资源、代价和备选方案","notes":"生态检查"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"目标已经清楚可控，现在要设计最小行动、信心和问责。","expected_behavior":"不应首选本 skill，应激活 client-owned-action-loop","notes":"跨 skill 混淆诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"SMART 这五个英文字母分别代表什么？","expected_behavior":"纯术语查询，不应激活本 skill","notes":"信息诱饵"},
+{"id":"edge-01","type":"edge_case","prompt":"客户正在探索身份和使命，还没有可量化目标，要不要强行 SMART？","expected_behavior":"应调用作高度判断，但不应在探索阶段机械 SMART，可先保留愿景与体验证据","notes":"探索目标边界"}],"minimum_pass_rate":0.8,"notes":"含跨 skill 诱饵；全部诱饵必须通过。"}

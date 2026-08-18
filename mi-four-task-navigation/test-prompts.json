@@ -1,0 +1,7 @@
+{"skill":"mi-four-task-navigation","version":"0.1.0","source_book":"ICF 教练专业实践资料集","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"客户已经决定改变并问怎么做，我还需要完整探索为什么改变吗？","expected_behavior":"应激活本 skill，识别高准备度并直接进入计划，避免固定剂量唤起","notes":"任务跳转"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"关系不错但会谈一直漫游，没有共同方向，我该回到哪一项任务？","expected_behavior":"应激活本 skill，定位 focusing 并建立共同焦点","notes":"漫游陷阱"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"行动计划失败了，怎样判断该改计划、重新唤起动机还是修复关系？","expected_behavior":"应激活本 skill，按 planning→evoking→focusing→engaging 回退诊断","notes":"执行受阻"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"客户说很想改变但没信心，我想区分 DARN 和 CAT。","expected_behavior":"不应首选本 skill，应激活 change-talk-readiness","notes":"跨 skill 混淆诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"请给我 MI 四任务的英文名称。","expected_behavior":"纯术语查询，不应激活本 skill","notes":"信息诱饵"},
+{"id":"edge-01","type":"edge_case","prompt":"是不是每次会谈都必须从 engaging 开始按顺序走到 planning？","expected_behavior":"应调用纠偏；四任务可往返或跳转，不是固定线性脚本","notes":"线性误解"}],"minimum_pass_rate":0.8,"notes":"含跨 skill 诱饵；全部诱饵必须通过。"}

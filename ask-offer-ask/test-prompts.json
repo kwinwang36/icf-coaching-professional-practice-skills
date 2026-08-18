@@ -1,0 +1,7 @@
+{"skill":"ask-offer-ask","version":"0.1.0","source_book":"ICF 教练专业实践资料集","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"客户明确问我某行业认证有哪些路径，我掌握事实，怎样回答又不变成说教？","expected_behavior":"应激活本 skill，先询问需求和许可、小块提供、再询问理解","notes":"事实信息"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"体检数据有一个风险百分位，我需要给客户反馈，怎样减少防御？","expected_behavior":"应激活本 skill，先问已有理解，许可式提供数据，再问反应","notes":"风险反馈"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"客户问‘你会怎么做’，我能否短暂切换顾问角色？","expected_behavior":"应激活本 skill，披露角色、取得许可、提供选项并交还选择","notes":"角色切换"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"我发现客户可能被恐惧驱动，想用观察或隐喻唤起觉察。","expected_behavior":"不应激活本 skill，应激活 permissioned-awareness-evocation","notes":"跨 skill 混淆诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"客户要我给出具体医疗诊断，我不是医生。","expected_behavior":"不应使用本 skill 越界，应激活 coaching-scope-referral","notes":"专业边界诱饵"},
+{"id":"edge-01","type":"edge_case","prompt":"客户说‘随便给我点建议’，这算充分许可吗？","expected_behavior":"应调用但需澄清具体需要和角色；笼统许可不能支持长篇或高风险建议","notes":"许可质量边界"}],"minimum_pass_rate":0.8,"notes":"含跨 skill 诱饵；全部诱饵必须通过。"}

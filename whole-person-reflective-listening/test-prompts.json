@@ -1,0 +1,7 @@
+{"skill":"whole-person-reflective-listening","version":"0.1.0","source_book":"ICF 教练专业实践资料集","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"客户嘴上说没事，但语速突然变慢并避开一个词，我该怎么听而不脑补？","expected_behavior":"应激活本 skill，分离通道、标记推断并用试探性反映核对","notes":"多通道不一致"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"客户反复说‘自律’，我怕按自己的理解回应，怎样确认这个词对他的意义？","expected_behavior":"应激活本 skill，使用客户原词、情境和反映检验意义","notes":"关键词定义"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"怎么做双面反映，既容纳想改变也容纳不想改变？","expected_behavior":"应激活本 skill，构造可校正的双面反映并观察后续展开","notes":"双面反映"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"我已经理解客户了，现在该用开放问题、肯定、反映还是总结？","expected_behavior":"不应首选本 skill，应激活 oars-response-selection","notes":"跨 skill 混淆诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"请分析这段录音的声学频谱。","expected_behavior":"技术音频分析，不应激活本 skill","notes":"非教练诱饵"},
+{"id":"edge-01","type":"edge_case","prompt":"客户皱眉了，我能不能反映‘你很愤怒’？","expected_behavior":"可调用，但应把皱眉与愤怒区分为观察和推断，以试探语气核对而非断言","notes":"非语言推断边界"}],"minimum_pass_rate":0.8,"notes":"含跨 skill 诱饵；全部诱饵必须通过。"}

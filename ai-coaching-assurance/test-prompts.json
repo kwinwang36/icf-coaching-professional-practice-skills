@@ -1,0 +1,7 @@
+{"skill":"ai-coaching-assurance","version":"0.1.0","source_book":"ICF 教练专业实践资料集","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"AI 教练用户满意度很高、回复很自然，能否宣传为经证实提升领导力？","expected_behavior":"应激活本 skill，区分体验与效果并要求正式研究和相称声明","notes":"指标替代"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"总体准确率不错，但少数文化群体表现很差，怎样做偏差验证？","expected_behavior":"应激活本 skill，做多样样本、分群指标、风险纠正和复验","notes":"分群偏差"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"模型更新后以前的安全和能力测试还算数吗？","expected_behavior":"应激活本 skill，按变更影响重新验证并监测漂移","notes":"生命周期复验"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"AI 用户出现自伤线索，怎样披露限制并转接真人支持？","expected_behavior":"不应首选本 skill，应激活 ai-identity-scope-escalation","notes":"跨 skill 混淆诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"请写一句更有同理心的聊天回复。","expected_behavior":"单句写作任务，不应激活本 skill","notes":"内容生成诱饵"},
+{"id":"edge-01","type":"edge_case","prompt":"系统已经加密并通过渗透测试，是否等于教练质量合格？","expected_behavior":"应调用纠偏；安全只是基线，还需能力、效果、偏差、可用性和运行监测","notes":"技术基线边界"}],"minimum_pass_rate":0.8,"notes":"含跨 skill 诱饵；全部诱饵必须通过。"}

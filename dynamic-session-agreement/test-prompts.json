@@ -1,0 +1,7 @@
+{"skill":"dynamic-session-agreement","version":"0.1.0","source_book":"ICF 教练专业实践资料集","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"客户说今天想改善整个人生，只有四十分钟，怎样把目标缩到可工作的范围？","expected_behavior":"应激活本 skill，校准目标高度、焦点、意义和成功证据","notes":"过大合约"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"谈到一半出现一个更紧迫的团队冲突，我能直接转向吗？","expected_behavior":"应激活本 skill，指出转向并让客户重新选择和确认成果","notes":"动态重协商"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"客户同时想谈升职、婚姻和健康，我怎么不替他决定？","expected_behavior":"应激活本 skill，列出竞争焦点并由客户选择本次优先项","notes":"多个焦点"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"客户目标很清楚，也已经决定行动，但执行信心只有三分，怎么完善计划？","expected_behavior":"不应激活本 skill，应激活 client-owned-action-loop","notes":"跨 skill 混淆诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"给我一个 60 分钟教练会谈的固定问题脚本。","expected_behavior":"不应直接激活并机械输出；应说明动态协议反对固定脚本","notes":"脚本诱饵"},
+{"id":"edge-01","type":"edge_case","prompt":"客户开场只说‘随便聊聊’，但看起来愿意探索，要不要立刻逼他定 SMART 目标？","expected_behavior":"可调用以温和形成可工作焦点，但不应强迫 SMART 或假定改变目标","notes":"探索性焦点边界"}],"minimum_pass_rate":0.8,"notes":"含跨 skill 诱饵；全部诱饵必须通过。"}
